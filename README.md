@@ -1,16 +1,14 @@
-## Hi there 👋
+# Fernando
 
-<!--
-**DarkCrow7/DarkCrow7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Reporting Specialist & BI Analyst at TELUS Digital. I build reporting automation, API-connected bots, and internal web tools that make operational data easier to access and use.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages & Web:** JavaScript, Python, SQL, HTML, CSS, Angular, Node.js
+- **Cloud & Automation:** Google Apps Script, Google Cloud Platform (GCP), Google Workspace, GitHub
+- **Data & BI:** Looker, Data Studio, Google Sheets
+- **Focus Areas:** Process automation, chatbot development, AI workflows, project management, and quality assurance / quality control
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/fernando-o-b44571427/)
