@@ -7,7 +7,7 @@
 I build typed web apps on the edge, manage GCP infrastructure with Python Pulumi, write BigQuery CI/CD pipelines, design custom multi-agent AI setups, and mod Unity games in C#.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-fortiz.dev-E0522D?style=for-the-badge)](https://fortiz.dev/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-o-b44571427/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fortiz-dev/)
 [![Fontis Live](https://img.shields.io/badge/LIVE_PROJECT-fontisfisio.me-3B7167?style=for-the-badge)](https://fontisfisio.me/)
 ![Location](https://img.shields.io/badge/GUATEMALA-333333?style=for-the-badge)
 ![Timezone](https://img.shields.io/badge/UTC--6-1E3A8A?style=for-the-badge)
@@ -59,5 +59,5 @@ I write reusable **Python Pulumi Component Resources (`pulumi-gcp`)** to stand u
 ---
 
 <div align="center">
-  <sub>Open to Senior Full-Stack, Cloud IaC & Applied AI roles · <a href="https://fortiz.dev/">fortiz.dev</a> · <a href="https://www.linkedin.com/in/fernando-o-b44571427/">Connect on LinkedIn</a></sub>
+  <sub>Open to Senior Full-Stack, Cloud IaC & Applied AI roles · <a href="https://fortiz.dev/">fortiz.dev</a> · <a href="https://www.linkedin.com/in/fortiz-dev/">Connect on LinkedIn</a></sub>
 </div>
